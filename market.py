@@ -6,14 +6,19 @@ produce = {
 
 shopping_list = ['mango','banana','grapes', 'orange']
 
-total_cost = 0
+def calculate_bill (produce_item,customer_list):
+    total_cost = 0
 
-for item in shopping_list:
-    if item in produce:
-        print (f"adding{item} to chart")
-        total_cost += produce[item]['Price']
-    else:
-        print(f"Sorry we are out of stock for {item}")
+    for item in shopping_list:
+        if item in produce:
+            print (f"adding {item} to chart")
+            total_cost += produce[item]['Price']
+        else:
+            print(f"Sorry we are out of stock for {item}")
 
-print(f"Your Total bill is UGX {total_cost}")
+    return(total_cost)
+
+final_bill = calculate_bill(produce,shopping_list)
+
+print(f"Your final bill is UGX {final_bill}")
 
