@@ -16,3 +16,4 @@ for item in shopping_list:
         print(f"Sorry we are out of stock for {item}")
 
 print(f"Your Total bill is UGX {total_cost}")
+
